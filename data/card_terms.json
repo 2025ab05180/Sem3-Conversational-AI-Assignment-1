@@ -1,0 +1,636 @@
+{
+  "_note": "Synthetic 'Most Important Terms and Conditions' (MITC) style clauses for the fictional cards in card_catalog.json. Coursework use only.",
+  "version": "2026.11-phase1",
+  "clauses": [
+    {
+      "clause_id": "NB-EVR-1",
+      "card_id": "NB-EVR",
+      "section": "fees",
+      "title": "Joining and annual fee",
+      "text": "A one-time joining fee of Rs 499 is billed in the first statement. An annual fee of Rs 499 plus applicable GST is charged from the second year onwards."
+    },
+    {
+      "clause_id": "NB-EVR-2",
+      "card_id": "NB-EVR",
+      "section": "fee_waiver",
+      "title": "Annual fee waiver",
+      "text": "The annual fee of Rs 499 is waived for the next year when eligible retail spends in the previous card year reach Rs 1,00,000 or more. Cash withdrawals, fees and EMI conversions do not count towards this spend."
+    },
+    {
+      "clause_id": "NB-EVR-3",
+      "card_id": "NB-EVR",
+      "section": "rewards",
+      "title": "Reward rates",
+      "text": "Cardholders earn value-back on eligible spends as follows: 5% on online shopping; 2% on groceries and supermarkets; 1% on dining and food delivery; 1% on travel (flights, hotels, rail and cabs); 1% on utility bills and recharges; 1% on all other eligible retail spends. Value-back is credited to the card account within 45 days of the statement date."
+    },
+    {
+      "clause_id": "NB-EVR-4",
+      "card_id": "NB-EVR",
+      "section": "reward_caps",
+      "title": "Reward caps and exclusions",
+      "text": "Online shopping value-back is capped at Rs 500 per calendar month; groceries and supermarkets value-back is capped at Rs 300 per calendar month. Fuel spends do not earn value-back. Rent payments, wallet loads, cash withdrawals and EMI conversions are excluded from value-back."
+    },
+    {
+      "clause_id": "NB-EVR-5",
+      "card_id": "NB-EVR",
+      "section": "lounge",
+      "title": "Airport lounge access",
+      "text": "The Nimbus Everyday Cashback does not include complimentary airport lounge access, domestic or international."
+    },
+    {
+      "clause_id": "NB-EVR-6",
+      "card_id": "NB-EVR",
+      "section": "forex",
+      "title": "Foreign currency markup",
+      "text": "Transactions made in a foreign currency, or in Indian rupees with merchants located outside India, attract a markup of 3.5% of the transaction amount plus GST."
+    },
+    {
+      "clause_id": "NB-EVR-7",
+      "card_id": "NB-EVR",
+      "section": "eligibility",
+      "title": "Eligibility",
+      "text": "Applicants must be Indian residents aged 21 to 60 years with a minimum net monthly income of Rs 25,000 (salaried) or equivalent annual income (self-employed). Approval is at the sole discretion of Nimbus Bank."
+    },
+    {
+      "clause_id": "NB-EVR-8",
+      "card_id": "NB-EVR",
+      "section": "charges",
+      "title": "Finance charges and late payment",
+      "text": "Finance charges of 3.6% per month apply on revolving balances and cash advances from the date of transaction. Late payment fee: Nil if the total amount due is below Rs 500; Rs 500 if it is Rs 500 to Rs 10,000; Rs 950 if it is above Rs 10,000. Cash advance fee: 2.5% of the amount withdrawn, minimum Rs 500."
+    },
+    {
+      "clause_id": "NB-EVR-9",
+      "card_id": "NB-EVR",
+      "section": "availability",
+      "title": "Availability",
+      "text": "The Nimbus Everyday Cashback is open for new applications through Nimbus Bank digital channels."
+    },
+    {
+      "clause_id": "NB-PLR-1",
+      "card_id": "NB-PLR",
+      "section": "fees",
+      "title": "Joining and annual fee",
+      "text": "A one-time joining fee of Rs 1,000 is billed in the first statement. An annual fee of Rs 1,000 plus applicable GST is charged from the second year onwards."
+    },
+    {
+      "clause_id": "NB-PLR-2",
+      "card_id": "NB-PLR",
+      "section": "fee_waiver",
+      "title": "Annual fee waiver",
+      "text": "The annual fee of Rs 1,000 is waived for the next year when eligible retail spends in the previous card year reach Rs 2,00,000 or more. Cash withdrawals, fees and EMI conversions do not count towards this spend."
+    },
+    {
+      "clause_id": "NB-PLR-3",
+      "card_id": "NB-PLR",
+      "section": "rewards",
+      "title": "Reward rates",
+      "text": "Cardholders earn value-back on eligible spends as follows: 3% on dining and food delivery; 3% on groceries and supermarkets; 2% on online shopping; 1.5% on travel (flights, hotels, rail and cabs); 1.5% on all other eligible retail spends; 1% on utility bills and recharges. Value-back is credited to the card account within 45 days of the statement date."
+    },
+    {
+      "clause_id": "NB-PLR-4",
+      "card_id": "NB-PLR",
+      "section": "reward_caps",
+      "title": "Reward caps and exclusions",
+      "text": "Dining and food delivery value-back is capped at Rs 600 per calendar month; groceries and supermarkets value-back is capped at Rs 400 per calendar month; online shopping value-back is capped at Rs 500 per calendar month. Fuel spends do not earn value-back. Rent payments, wallet loads, cash withdrawals and EMI conversions are excluded from value-back."
+    },
+    {
+      "clause_id": "NB-PLR-5",
+      "card_id": "NB-PLR",
+      "section": "lounge",
+      "title": "Airport lounge access",
+      "text": "The primary cardholder gets 4 complimentary domestic airport lounge visits per year. Unused visits do not carry forward."
+    },
+    {
+      "clause_id": "NB-PLR-6",
+      "card_id": "NB-PLR",
+      "section": "forex",
+      "title": "Foreign currency markup",
+      "text": "Transactions made in a foreign currency, or in Indian rupees with merchants located outside India, attract a markup of 3.5% of the transaction amount plus GST."
+    },
+    {
+      "clause_id": "NB-PLR-7",
+      "card_id": "NB-PLR",
+      "section": "eligibility",
+      "title": "Eligibility",
+      "text": "Applicants must be Indian residents aged 21 to 60 years with a minimum net monthly income of Rs 40,000 (salaried) or equivalent annual income (self-employed). Approval is at the sole discretion of Nimbus Bank."
+    },
+    {
+      "clause_id": "NB-PLR-8",
+      "card_id": "NB-PLR",
+      "section": "charges",
+      "title": "Finance charges and late payment",
+      "text": "Finance charges of 3.6% per month apply on revolving balances and cash advances from the date of transaction. Late payment fee: Nil if the total amount due is below Rs 500; Rs 500 if it is Rs 500 to Rs 10,000; Rs 950 if it is above Rs 10,000. Cash advance fee: 2.5% of the amount withdrawn, minimum Rs 500."
+    },
+    {
+      "clause_id": "NB-PLR-9",
+      "card_id": "NB-PLR",
+      "section": "availability",
+      "title": "Availability",
+      "text": "The Nimbus Platinum Rewards is open for new applications through Nimbus Bank digital channels."
+    },
+    {
+      "clause_id": "OR-VOY-1",
+      "card_id": "OR-VOY",
+      "section": "fees",
+      "title": "Joining and annual fee",
+      "text": "A one-time joining fee of Rs 2,500 is billed in the first statement. An annual fee of Rs 2,500 plus applicable GST is charged from the second year onwards."
+    },
+    {
+      "clause_id": "OR-VOY-2",
+      "card_id": "OR-VOY",
+      "section": "fee_waiver",
+      "title": "Annual fee waiver",
+      "text": "The annual fee of Rs 2,500 is waived for the next year when eligible retail spends in the previous card year reach Rs 3,00,000 or more. Cash withdrawals, fees and EMI conversions do not count towards this spend."
+    },
+    {
+      "clause_id": "OR-VOY-3",
+      "card_id": "OR-VOY",
+      "section": "rewards",
+      "title": "Reward rates",
+      "text": "Cardholders earn value-back on eligible spends as follows: 5% on travel (flights, hotels, rail and cabs); 2% on dining and food delivery; 1.25% on groceries and supermarkets; 1.25% on online shopping; 1.25% on all other eligible retail spends; 1% on utility bills and recharges. Value-back is credited to the card account within 45 days of the statement date."
+    },
+    {
+      "clause_id": "OR-VOY-4",
+      "card_id": "OR-VOY",
+      "section": "reward_caps",
+      "title": "Reward caps and exclusions",
+      "text": "Travel (flights, hotels, rail and cabs) value-back is capped at Rs 1,500 per calendar month; dining and food delivery value-back is capped at Rs 500 per calendar month. Fuel spends do not earn value-back. Rent payments, wallet loads, cash withdrawals and EMI conversions are excluded from value-back."
+    },
+    {
+      "clause_id": "OR-VOY-5",
+      "card_id": "OR-VOY",
+      "section": "lounge",
+      "title": "Airport lounge access",
+      "text": "The primary cardholder gets 8 complimentary domestic airport lounge visits per year and 2 complimentary international lounge visits per year. Unused visits do not carry forward."
+    },
+    {
+      "clause_id": "OR-VOY-6",
+      "card_id": "OR-VOY",
+      "section": "forex",
+      "title": "Foreign currency markup",
+      "text": "Transactions made in a foreign currency, or in Indian rupees with merchants located outside India, attract a markup of 2% of the transaction amount plus GST."
+    },
+    {
+      "clause_id": "OR-VOY-7",
+      "card_id": "OR-VOY",
+      "section": "eligibility",
+      "title": "Eligibility",
+      "text": "Applicants must be Indian residents aged 21 to 60 years with a minimum net monthly income of Rs 60,000 (salaried) or equivalent annual income (self-employed). Approval is at the sole discretion of Orion Bank."
+    },
+    {
+      "clause_id": "OR-VOY-8",
+      "card_id": "OR-VOY",
+      "section": "charges",
+      "title": "Finance charges and late payment",
+      "text": "Finance charges of 3.5% per month apply on revolving balances and cash advances from the date of transaction. Late payment fee: Nil if the total amount due is below Rs 500; Rs 400 for Rs 500 to Rs 5,000; Rs 750 for Rs 5,001 to Rs 20,000; Rs 1,100 above Rs 20,000. Cash advance fee: 2.5% of the amount withdrawn, minimum Rs 450."
+    },
+    {
+      "clause_id": "OR-VOY-9",
+      "card_id": "OR-VOY",
+      "section": "availability",
+      "title": "Availability",
+      "text": "The Orion Voyager Travel is open for new applications through Orion Bank digital channels."
+    },
+    {
+      "clause_id": "OR-PFU-1",
+      "card_id": "OR-PFU",
+      "section": "fees",
+      "title": "Joining and annual fee",
+      "text": "A one-time joining fee of Rs 499 is billed in the first statement. An annual fee of Rs 499 plus applicable GST is charged from the second year onwards."
+    },
+    {
+      "clause_id": "OR-PFU-2",
+      "card_id": "OR-PFU",
+      "section": "fee_waiver",
+      "title": "Annual fee waiver",
+      "text": "The annual fee of Rs 499 is waived for the next year when eligible retail spends in the previous card year reach Rs 50,000 or more. Cash withdrawals, fees and EMI conversions do not count towards this spend."
+    },
+    {
+      "clause_id": "OR-PFU-3",
+      "card_id": "OR-PFU",
+      "section": "rewards",
+      "title": "Reward rates",
+      "text": "Cardholders earn value-back on eligible spends as follows: 4% on fuel stations; 1% on groceries and supermarkets; 0.5% on dining and food delivery; 0.5% on travel (flights, hotels, rail and cabs); 0.5% on online shopping; 0.5% on utility bills and recharges; 0.5% on all other eligible retail spends. Value-back is credited to the card account within 45 days of the statement date."
+    },
+    {
+      "clause_id": "OR-PFU-4",
+      "card_id": "OR-PFU",
+      "section": "reward_caps",
+      "title": "Reward caps and exclusions",
+      "text": "Fuel stations value-back is capped at Rs 250 per calendar month. Fuel value-back of 4% includes the 1% fuel surcharge waiver on transactions between Rs 400 and Rs 4,000. Rent payments, wallet loads, cash withdrawals and EMI conversions are excluded from value-back."
+    },
+    {
+      "clause_id": "OR-PFU-5",
+      "card_id": "OR-PFU",
+      "section": "lounge",
+      "title": "Airport lounge access",
+      "text": "The Orion Platinum Fuel does not include complimentary airport lounge access, domestic or international."
+    },
+    {
+      "clause_id": "OR-PFU-6",
+      "card_id": "OR-PFU",
+      "section": "forex",
+      "title": "Foreign currency markup",
+      "text": "Transactions made in a foreign currency, or in Indian rupees with merchants located outside India, attract a markup of 3.5% of the transaction amount plus GST."
+    },
+    {
+      "clause_id": "OR-PFU-7",
+      "card_id": "OR-PFU",
+      "section": "eligibility",
+      "title": "Eligibility",
+      "text": "Applicants must be Indian residents aged 21 to 60 years with a minimum net monthly income of Rs 20,000 (salaried) or equivalent annual income (self-employed). Approval is at the sole discretion of Orion Bank."
+    },
+    {
+      "clause_id": "OR-PFU-8",
+      "card_id": "OR-PFU",
+      "section": "charges",
+      "title": "Finance charges and late payment",
+      "text": "Finance charges of 3.5% per month apply on revolving balances and cash advances from the date of transaction. Late payment fee: Nil if the total amount due is below Rs 500; Rs 400 for Rs 500 to Rs 5,000; Rs 750 for Rs 5,001 to Rs 20,000; Rs 1,100 above Rs 20,000. Cash advance fee: 2.5% of the amount withdrawn, minimum Rs 450."
+    },
+    {
+      "clause_id": "OR-PFU-9",
+      "card_id": "OR-PFU",
+      "section": "availability",
+      "title": "Availability",
+      "text": "The Orion Platinum Fuel is open for new applications through Orion Bank digital channels."
+    },
+    {
+      "clause_id": "OR-ELT-1",
+      "card_id": "OR-ELT",
+      "section": "fees",
+      "title": "Joining and annual fee",
+      "text": "A one-time joining fee of Rs 10,000 is billed in the first statement. An annual fee of Rs 10,000 plus applicable GST is charged from the second year onwards."
+    },
+    {
+      "clause_id": "OR-ELT-2",
+      "card_id": "OR-ELT",
+      "section": "fee_waiver",
+      "title": "Annual fee waiver",
+      "text": "The annual fee of Rs 10,000 is waived for the next year when eligible retail spends in the previous card year reach Rs 10,00,000 or more. Cash withdrawals, fees and EMI conversions do not count towards this spend."
+    },
+    {
+      "clause_id": "OR-ELT-3",
+      "card_id": "OR-ELT",
+      "section": "rewards",
+      "title": "Reward rates",
+      "text": "Cardholders earn value-back on eligible spends as follows: 3.3% on travel (flights, hotels, rail and cabs); 3.3% on dining and food delivery; 3.3% on groceries and supermarkets; 3.3% on online shopping; 3.3% on all other eligible retail spends; 1% on utility bills and recharges; 1% on fuel stations. Value-back is credited to the card account within 45 days of the statement date."
+    },
+    {
+      "clause_id": "OR-ELT-4",
+      "card_id": "OR-ELT",
+      "section": "reward_caps",
+      "title": "Reward caps and exclusions",
+      "text": "There is no monthly cap on value-back for any category. Fuel value-back of 1% includes the 1% fuel surcharge waiver on transactions between Rs 400 and Rs 4,000. Rent payments, wallet loads, cash withdrawals and EMI conversions are excluded from value-back."
+    },
+    {
+      "clause_id": "OR-ELT-5",
+      "card_id": "OR-ELT",
+      "section": "lounge",
+      "title": "Airport lounge access",
+      "text": "The primary cardholder gets 24 complimentary domestic airport lounge visits per year and 12 complimentary international lounge visits per year. Unused visits do not carry forward."
+    },
+    {
+      "clause_id": "OR-ELT-6",
+      "card_id": "OR-ELT",
+      "section": "forex",
+      "title": "Foreign currency markup",
+      "text": "Transactions made in a foreign currency, or in Indian rupees with merchants located outside India, attract a markup of 1.5% of the transaction amount plus GST."
+    },
+    {
+      "clause_id": "OR-ELT-7",
+      "card_id": "OR-ELT",
+      "section": "eligibility",
+      "title": "Eligibility",
+      "text": "Applicants must be Indian residents aged 21 to 60 years with a minimum net monthly income of Rs 2,00,000 (salaried) or equivalent annual income (self-employed). Approval is at the sole discretion of Orion Bank."
+    },
+    {
+      "clause_id": "OR-ELT-8",
+      "card_id": "OR-ELT",
+      "section": "charges",
+      "title": "Finance charges and late payment",
+      "text": "Finance charges of 3.5% per month apply on revolving balances and cash advances from the date of transaction. Late payment fee: Nil if the total amount due is below Rs 500; Rs 400 for Rs 500 to Rs 5,000; Rs 750 for Rs 5,001 to Rs 20,000; Rs 1,100 above Rs 20,000. Cash advance fee: 2.5% of the amount withdrawn, minimum Rs 450."
+    },
+    {
+      "clause_id": "OR-ELT-9",
+      "card_id": "OR-ELT",
+      "section": "availability",
+      "title": "Availability",
+      "text": "Orion Bank has paused new applications for the Orion Elite Metal until further notice. Existing cardholders are not affected."
+    },
+    {
+      "clause_id": "KS-ZRO-1",
+      "card_id": "KS-ZRO",
+      "section": "fees",
+      "title": "Joining and annual fee",
+      "text": "The Kestrel Zero Fee is a lifetime-free card. No joining fee and no annual fee are charged for the primary card or for add-on cards."
+    },
+    {
+      "clause_id": "KS-ZRO-2",
+      "card_id": "KS-ZRO",
+      "section": "fee_waiver",
+      "title": "Annual fee waiver",
+      "text": "As the Kestrel Zero Fee carries no annual fee, no spend condition applies for a fee waiver."
+    },
+    {
+      "clause_id": "KS-ZRO-3",
+      "card_id": "KS-ZRO",
+      "section": "rewards",
+      "title": "Reward rates",
+      "text": "Cardholders earn value-back on eligible spends as follows: 2% on utility bills and recharges; 1.5% on online shopping; 0.75% on dining and food delivery; 0.75% on groceries and supermarkets; 0.75% on travel (flights, hotels, rail and cabs); 0.75% on all other eligible retail spends. Value-back is credited to the card account within 45 days of the statement date."
+    },
+    {
+      "clause_id": "KS-ZRO-4",
+      "card_id": "KS-ZRO",
+      "section": "reward_caps",
+      "title": "Reward caps and exclusions",
+      "text": "Online shopping value-back is capped at Rs 300 per calendar month; utility bills and recharges value-back is capped at Rs 200 per calendar month. Fuel spends do not earn value-back. Rent payments, wallet loads, cash withdrawals and EMI conversions are excluded from value-back."
+    },
+    {
+      "clause_id": "KS-ZRO-5",
+      "card_id": "KS-ZRO",
+      "section": "lounge",
+      "title": "Airport lounge access",
+      "text": "The Kestrel Zero Fee does not include complimentary airport lounge access, domestic or international."
+    },
+    {
+      "clause_id": "KS-ZRO-6",
+      "card_id": "KS-ZRO",
+      "section": "forex",
+      "title": "Foreign currency markup",
+      "text": "Transactions made in a foreign currency, or in Indian rupees with merchants located outside India, attract a markup of 2.99% of the transaction amount plus GST."
+    },
+    {
+      "clause_id": "KS-ZRO-7",
+      "card_id": "KS-ZRO",
+      "section": "eligibility",
+      "title": "Eligibility",
+      "text": "Applicants must be Indian residents aged 21 to 60 years with a minimum net monthly income of Rs 15,000 (salaried) or equivalent annual income (self-employed). Approval is at the sole discretion of Kestrel Bank."
+    },
+    {
+      "clause_id": "KS-ZRO-8",
+      "card_id": "KS-ZRO",
+      "section": "charges",
+      "title": "Finance charges and late payment",
+      "text": "Finance charges of 3.75% per month apply on revolving balances and cash advances from the date of transaction. Late payment fee: Nil if the total amount due is below Rs 100; Rs 500 up to Rs 10,000; Rs 1,000 above Rs 10,000. Cash advance fee: 2.5% of the amount withdrawn, minimum Rs 500."
+    },
+    {
+      "clause_id": "KS-ZRO-9",
+      "card_id": "KS-ZRO",
+      "section": "availability",
+      "title": "Availability",
+      "text": "The Kestrel Zero Fee is open for new applications through Kestrel Bank digital channels."
+    },
+    {
+      "clause_id": "KS-DNS-1",
+      "card_id": "KS-DNS",
+      "section": "fees",
+      "title": "Joining and annual fee",
+      "text": "A one-time joining fee of Rs 750 is billed in the first statement. An annual fee of Rs 750 plus applicable GST is charged from the second year onwards."
+    },
+    {
+      "clause_id": "KS-DNS-2",
+      "card_id": "KS-DNS",
+      "section": "fee_waiver",
+      "title": "Annual fee waiver",
+      "text": "The annual fee of Rs 750 is waived for the next year when eligible retail spends in the previous card year reach Rs 1,50,000 or more. Cash withdrawals, fees and EMI conversions do not count towards this spend."
+    },
+    {
+      "clause_id": "KS-DNS-3",
+      "card_id": "KS-DNS",
+      "section": "rewards",
+      "title": "Reward rates",
+      "text": "Cardholders earn value-back on eligible spends as follows: 5% on dining and food delivery; 2.5% on groceries and supermarkets; 2% on online shopping; 1% on travel (flights, hotels, rail and cabs); 1% on utility bills and recharges; 1% on all other eligible retail spends. Value-back is credited to the card account within 45 days of the statement date."
+    },
+    {
+      "clause_id": "KS-DNS-4",
+      "card_id": "KS-DNS",
+      "section": "reward_caps",
+      "title": "Reward caps and exclusions",
+      "text": "Dining and food delivery value-back is capped at Rs 500 per calendar month; groceries and supermarkets value-back is capped at Rs 300 per calendar month; online shopping value-back is capped at Rs 400 per calendar month. Fuel spends do not earn value-back. Rent payments, wallet loads, cash withdrawals and EMI conversions are excluded from value-back."
+    },
+    {
+      "clause_id": "KS-DNS-5",
+      "card_id": "KS-DNS",
+      "section": "lounge",
+      "title": "Airport lounge access",
+      "text": "The primary cardholder gets 2 complimentary domestic airport lounge visits per year. Unused visits do not carry forward."
+    },
+    {
+      "clause_id": "KS-DNS-6",
+      "card_id": "KS-DNS",
+      "section": "forex",
+      "title": "Foreign currency markup",
+      "text": "Transactions made in a foreign currency, or in Indian rupees with merchants located outside India, attract a markup of 3.5% of the transaction amount plus GST."
+    },
+    {
+      "clause_id": "KS-DNS-7",
+      "card_id": "KS-DNS",
+      "section": "eligibility",
+      "title": "Eligibility",
+      "text": "Applicants must be Indian residents aged 21 to 60 years with a minimum net monthly income of Rs 30,000 (salaried) or equivalent annual income (self-employed). Approval is at the sole discretion of Kestrel Bank."
+    },
+    {
+      "clause_id": "KS-DNS-8",
+      "card_id": "KS-DNS",
+      "section": "charges",
+      "title": "Finance charges and late payment",
+      "text": "Finance charges of 3.75% per month apply on revolving balances and cash advances from the date of transaction. Late payment fee: Nil if the total amount due is below Rs 100; Rs 500 up to Rs 10,000; Rs 1,000 above Rs 10,000. Cash advance fee: 2.5% of the amount withdrawn, minimum Rs 500."
+    },
+    {
+      "clause_id": "KS-DNS-9",
+      "card_id": "KS-DNS",
+      "section": "availability",
+      "title": "Availability",
+      "text": "The Kestrel Dine & Shop is open for new applications through Kestrel Bank digital channels."
+    },
+    {
+      "clause_id": "SF-SHP-1",
+      "card_id": "SF-SHP",
+      "section": "fees",
+      "title": "Joining and annual fee",
+      "text": "A one-time joining fee of Rs 500 is billed in the first statement. An annual fee of Rs 500 plus applicable GST is charged from the second year onwards."
+    },
+    {
+      "clause_id": "SF-SHP-2",
+      "card_id": "SF-SHP",
+      "section": "fee_waiver",
+      "title": "Annual fee waiver",
+      "text": "The annual fee of Rs 500 is waived for the next year when eligible retail spends in the previous card year reach Rs 1,00,000 or more. Cash withdrawals, fees and EMI conversions do not count towards this spend."
+    },
+    {
+      "clause_id": "SF-SHP-3",
+      "card_id": "SF-SHP",
+      "section": "rewards",
+      "title": "Reward rates",
+      "text": "Cardholders earn value-back on eligible spends as follows: 5% on online shopping; 5% on groceries and supermarkets; 1% on dining and food delivery; 1% on travel (flights, hotels, rail and cabs); 1% on utility bills and recharges; 1% on all other eligible retail spends. Value-back is credited to the card account within 45 days of the statement date."
+    },
+    {
+      "clause_id": "SF-SHP-4",
+      "card_id": "SF-SHP",
+      "section": "reward_caps",
+      "title": "Reward caps and exclusions",
+      "text": "Online shopping value-back is capped at Rs 1,000 per calendar month; groceries and supermarkets value-back is capped at Rs 500 per calendar month. Fuel spends do not earn value-back. Rent payments, wallet loads, cash withdrawals and EMI conversions are excluded from value-back."
+    },
+    {
+      "clause_id": "SF-SHP-5",
+      "card_id": "SF-SHP",
+      "section": "lounge",
+      "title": "Airport lounge access",
+      "text": "The Saffron ShopMore does not include complimentary airport lounge access, domestic or international."
+    },
+    {
+      "clause_id": "SF-SHP-6",
+      "card_id": "SF-SHP",
+      "section": "forex",
+      "title": "Foreign currency markup",
+      "text": "Transactions made in a foreign currency, or in Indian rupees with merchants located outside India, attract a markup of 3.5% of the transaction amount plus GST."
+    },
+    {
+      "clause_id": "SF-SHP-7",
+      "card_id": "SF-SHP",
+      "section": "eligibility",
+      "title": "Eligibility",
+      "text": "Applicants must be Indian residents aged 21 to 60 years with a minimum net monthly income of Rs 25,000 (salaried) or equivalent annual income (self-employed). Approval is at the sole discretion of Saffron Bank."
+    },
+    {
+      "clause_id": "SF-SHP-8",
+      "card_id": "SF-SHP",
+      "section": "charges",
+      "title": "Finance charges and late payment",
+      "text": "Finance charges of 3.49% per month apply on revolving balances and cash advances from the date of transaction. Late payment fee: Nil if the total amount due is below Rs 500; Rs 600 for Rs 500 to Rs 15,000; Rs 1,200 above Rs 15,000. Cash advance fee: 3% of the amount withdrawn, minimum Rs 500."
+    },
+    {
+      "clause_id": "SF-SHP-9",
+      "card_id": "SF-SHP",
+      "section": "availability",
+      "title": "Availability",
+      "text": "The Saffron ShopMore is open for new applications through Saffron Bank digital channels."
+    },
+    {
+      "clause_id": "SF-SIG-1",
+      "card_id": "SF-SIG",
+      "section": "fees",
+      "title": "Joining and annual fee",
+      "text": "A one-time joining fee of Rs 4,999 is billed in the first statement. An annual fee of Rs 4,999 plus applicable GST is charged from the second year onwards."
+    },
+    {
+      "clause_id": "SF-SIG-2",
+      "card_id": "SF-SIG",
+      "section": "fee_waiver",
+      "title": "Annual fee waiver",
+      "text": "The annual fee of Rs 4,999 is waived for the next year when eligible retail spends in the previous card year reach Rs 5,00,000 or more. Cash withdrawals, fees and EMI conversions do not count towards this spend."
+    },
+    {
+      "clause_id": "SF-SIG-3",
+      "card_id": "SF-SIG",
+      "section": "rewards",
+      "title": "Reward rates",
+      "text": "Cardholders earn value-back on eligible spends as follows: 6% on travel (flights, hotels, rail and cabs); 3% on dining and food delivery; 1.5% on groceries and supermarkets; 1.5% on online shopping; 1.5% on all other eligible retail spends; 1% on utility bills and recharges. Value-back is credited to the card account within 45 days of the statement date."
+    },
+    {
+      "clause_id": "SF-SIG-4",
+      "card_id": "SF-SIG",
+      "section": "reward_caps",
+      "title": "Reward caps and exclusions",
+      "text": "Travel (flights, hotels, rail and cabs) value-back is capped at Rs 3,000 per calendar month; dining and food delivery value-back is capped at Rs 1,000 per calendar month. Fuel spends do not earn value-back. Rent payments, wallet loads, cash withdrawals and EMI conversions are excluded from value-back."
+    },
+    {
+      "clause_id": "SF-SIG-5",
+      "card_id": "SF-SIG",
+      "section": "lounge",
+      "title": "Airport lounge access",
+      "text": "The primary cardholder gets 12 complimentary domestic airport lounge visits per year and 6 complimentary international lounge visits per year. Unused visits do not carry forward."
+    },
+    {
+      "clause_id": "SF-SIG-6",
+      "card_id": "SF-SIG",
+      "section": "forex",
+      "title": "Foreign currency markup",
+      "text": "Transactions made in a foreign currency, or in Indian rupees with merchants located outside India, attract a markup of 1.5% of the transaction amount plus GST."
+    },
+    {
+      "clause_id": "SF-SIG-7",
+      "card_id": "SF-SIG",
+      "section": "eligibility",
+      "title": "Eligibility",
+      "text": "Applicants must be Indian residents aged 21 to 60 years with a minimum net monthly income of Rs 1,00,000 (salaried) or equivalent annual income (self-employed). Approval is at the sole discretion of Saffron Bank."
+    },
+    {
+      "clause_id": "SF-SIG-8",
+      "card_id": "SF-SIG",
+      "section": "charges",
+      "title": "Finance charges and late payment",
+      "text": "Finance charges of 3.49% per month apply on revolving balances and cash advances from the date of transaction. Late payment fee: Nil if the total amount due is below Rs 500; Rs 600 for Rs 500 to Rs 15,000; Rs 1,200 above Rs 15,000. Cash advance fee: 3% of the amount withdrawn, minimum Rs 500."
+    },
+    {
+      "clause_id": "SF-SIG-9",
+      "card_id": "SF-SIG",
+      "section": "availability",
+      "title": "Availability",
+      "text": "The Saffron Signature Travel is open for new applications through Saffron Bank digital channels."
+    },
+    {
+      "clause_id": "SF-STR-1",
+      "card_id": "SF-STR",
+      "section": "fees",
+      "title": "Joining and annual fee",
+      "text": "The Saffron Starter is a lifetime-free card. No joining fee and no annual fee are charged for the primary card or for add-on cards."
+    },
+    {
+      "clause_id": "SF-STR-2",
+      "card_id": "SF-STR",
+      "section": "fee_waiver",
+      "title": "Annual fee waiver",
+      "text": "As the Saffron Starter carries no annual fee, no spend condition applies for a fee waiver."
+    },
+    {
+      "clause_id": "SF-STR-3",
+      "card_id": "SF-STR",
+      "section": "rewards",
+      "title": "Reward rates",
+      "text": "Cardholders earn value-back on eligible spends as follows: 1% on dining and food delivery; 1% on groceries and supermarkets; 1% on travel (flights, hotels, rail and cabs); 1% on online shopping; 1% on utility bills and recharges; 1% on all other eligible retail spends. Value-back is credited to the card account within 45 days of the statement date."
+    },
+    {
+      "clause_id": "SF-STR-4",
+      "card_id": "SF-STR",
+      "section": "reward_caps",
+      "title": "Reward caps and exclusions",
+      "text": "There is no monthly cap on value-back for any category. Fuel spends do not earn value-back. Rent payments, wallet loads, cash withdrawals and EMI conversions are excluded from value-back."
+    },
+    {
+      "clause_id": "SF-STR-5",
+      "card_id": "SF-STR",
+      "section": "lounge",
+      "title": "Airport lounge access",
+      "text": "The Saffron Starter does not include complimentary airport lounge access, domestic or international."
+    },
+    {
+      "clause_id": "SF-STR-6",
+      "card_id": "SF-STR",
+      "section": "forex",
+      "title": "Foreign currency markup",
+      "text": "Transactions made in a foreign currency, or in Indian rupees with merchants located outside India, attract a markup of 3.5% of the transaction amount plus GST."
+    },
+    {
+      "clause_id": "SF-STR-7",
+      "card_id": "SF-STR",
+      "section": "eligibility",
+      "title": "Eligibility",
+      "text": "Applicants must be Indian residents aged 21 to 60 years with a minimum net monthly income of Rs 10,000 (salaried) or equivalent annual income (self-employed). Approval is at the sole discretion of Saffron Bank."
+    },
+    {
+      "clause_id": "SF-STR-8",
+      "card_id": "SF-STR",
+      "section": "charges",
+      "title": "Finance charges and late payment",
+      "text": "Finance charges of 3.49% per month apply on revolving balances and cash advances from the date of transaction. Late payment fee: Nil if the total amount due is below Rs 500; Rs 600 for Rs 500 to Rs 15,000; Rs 1,200 above Rs 15,000. Cash advance fee: 3% of the amount withdrawn, minimum Rs 500."
+    },
+    {
+      "clause_id": "SF-STR-9",
+      "card_id": "SF-STR",
+      "section": "availability",
+      "title": "Availability",
+      "text": "The Saffron Starter is open for new applications through Saffron Bank digital channels."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "run_at": "2026-11-30 12:19",
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "catalog_version": "2026.11-phase1",
+  "intent": {
+    "n": 48,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "errors": []
+  },
+  "slots": {
+    "n": 20,
+    "precision": 0.97,
+    "recall": 0.97,
+    "f1": 0.97,
+    "errors": [
+      {
+        "text": "about 35,000 monthly, mostly groceries",
+        "missing": [
+          "('monthly_spend', 35000)"
+        ],
+        "extra": [
+          "('bare_amounts', 35000)"
+        ]
+      }
+    ]
+  },
+  "scenario": {
+    "scenarios": {
+      "UC1": {
+        "title": "Several details in one message, recommendation, application with confirmation",
+        "success": true,
+        "user_turns": 5
+      },
+      "UC2": {
+        "title": "Missing details collected turn by turn, context-resolved numbers, invalid value re-asked",
+        "success": true,
+        "user_turns": 9
+      },
+      "UC3": {
+        "title": "User correction after a card is offered: dependent values re-checked",
+        "success": true,
+        "user_turns": 6
+      },
+      "UC4": {
+        "title": "Questions on card terms answered from the terms document with citations; context carried by 'it'",
+        "success": true,
+        "user_turns": 5
+      },
+      "UC5": {
+        "title": "Ambiguous reference, unavailable card, unknown card and out-of-scope request",
+        "success": true,
+        "user_turns": 5
+      },
+      "UC6": {
+        "title": "Mock issuer service failure, honest error, retry, and lookup of a non-existent record",
+        "success": true,
+        "user_turns": 7
+      },
+      "N1": {
+        "title": "Empty and whitespace-only input",
+        "success": true,
+        "user_turns": 1
+      },
+      "N2": {
+        "title": "Gibberish input",
+        "success": true,
+        "user_turns": 1
+      },
+      "N3": {
+        "title": "Out-of-range values rejected and re-asked",
+        "success": true,
+        "user_turns": 2
+      },
+      "N4": {
+        "title": "Income below the selected card's minimum: request blocked, eligible cards offered",
+        "success": true,
+        "user_turns": 3
+      },
+      "N5": {
+        "title": "User says no at the confirmation step",
+        "success": true,
+        "user_turns": 4
+      },
+      "N6": {
+        "title": "Over-long input",
+        "success": true,
+        "user_turns": 1
+      },
+      "N7": {
+        "title": "Confirmation and ordinal with nothing pending",
+        "success": true,
+        "user_turns": 2
+      },
+      "N8": {
+        "title": "No card satisfies the constraints",
+        "success": true,
+        "user_turns": 2
+      }
+    },
+    "task_success_use_cases": "6/6",
+    "task_success_edge_cases": "8/8",
+    "avg_user_turns_to_completed_request": 6.75,
+    "citations": {
+      "total": 211,
+      "invalid_ids": 0,
+      "brackets_mixing_cards": 0,
+      "validity": 1.0
+    },
+    "groundedness": {
+      "reference_claims": 4,
+      "claims_backed_by_service_and_record": 4,
+      "failed_service_calls": 2,
+      "failed_calls_showing_a_reference": 0
+    },
+    "latency_ms": {
+      "turns_measured": 265,
+      "repeats": 5,
+      "median": 0.314,
+      "p95": 0.716,
+      "max": 1.423
+    }
+  }
+}

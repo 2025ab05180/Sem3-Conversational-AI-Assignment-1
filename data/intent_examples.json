@@ -1,0 +1,66 @@
+{
+  "_note": "Hand-written example utterances used by the nearest-neighbour fallback intent model. Kept separate from eval/nlu_testset.json, which is only used for evaluation.",
+  "intents": {
+    "greet": [
+      "hi", "hello there", "hey", "good morning", "hi i need a credit card", "hello, can you help me pick a card",
+      "namaste", "hey there i am looking for a new card"
+    ],
+    "provide_info": [
+      "i spend around thirty thousand every month", "most of my money goes on groceries",
+      "my salary is sixty thousand", "i am fine paying a small yearly charge",
+      "i eat out a lot", "i mostly buy things on amazon", "i drive to work daily so petrol is big for me",
+      "i fly every month for work", "i travel abroad twice a year", "i want airport lounge access",
+      "my monthly expenses are about forty thousand"
+    ],
+    "recommend": [
+      "which card should i get", "what do you suggest", "give me your recommendation", "show me the best options",
+      "what are the best cards for me", "find a card that suits me", "what would you pick for me",
+      "show me some cards", "list the cards that fit me"
+    ],
+    "compare": [
+      "compare these two cards", "how is the first different from the second", "put them side by side",
+      "which one is better between them", "what is the difference between the options"
+    ],
+    "ask_term": [
+      "what is the late payment fee", "how much is the forex markup", "is there a cap on the cashback",
+      "what interest do they charge", "does it come with lounge access", "how do i get the annual fee waived",
+      "what is the minimum income needed", "is fuel excluded from rewards", "what is the cash withdrawal charge"
+    ],
+    "card_info": [
+      "tell me about that card", "give me details of the card", "what does that card offer",
+      "more information on it please"
+    ],
+    "select_card": [
+      "i will go with that one", "i want to apply for it", "apply for the first one", "lets go with the second",
+      "i choose that card", "sign me up for it", "i would like to take the third one"
+    ],
+    "affirm": [
+      "yes", "yes please", "sure go ahead", "ok submit it", "confirm", "that is right", "yep do it", "absolutely"
+    ],
+    "deny": [
+      "no", "no thanks", "not now", "cancel it", "do not submit", "nope", "hold on dont do that"
+    ],
+    "check_application": [
+      "what is the status of my application", "did my application go through", "check my application",
+      "track my request"
+    ],
+    "show_summary": [
+      "what have you noted so far", "show me what you have", "give me a summary", "what details do you have"
+    ],
+    "restart": [
+      "start over", "let us begin again", "reset everything", "forget everything and restart"
+    ],
+    "help": [
+      "help", "what can you do", "how does this work", "what kind of questions can i ask"
+    ],
+    "goodbye": [
+      "bye", "thanks that is all", "see you later", "goodbye and thanks", "i am done"
+    ],
+    "out_of_scope": [
+      "what is the weather today", "book me a flight to delhi", "what is my credit score", "i need a personal loan",
+      "tell me a joke", "which stocks should i buy", "increase my card limit", "block my card",
+      "what is my account balance", "pay my electricity bill for me", "who won the cricket match",
+      "how do i reset my net banking password"
+    ]
+  }
+}

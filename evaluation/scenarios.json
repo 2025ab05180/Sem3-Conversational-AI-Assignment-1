@@ -1,0 +1,198 @@
+{
+  "_note": "Scripted conversations for the five-plus use cases and the negative/edge tests. Each step is either a user turn with expectations, or a harness step that changes the mock environment (e.g. take an issuer API down). Used by tests/test_scenarios.py, scripts/run_transcripts.py and eval/evaluate.py.",
+  "use_cases": [
+    {
+      "id": "UC1",
+      "title": "Several details in one message, recommendation, application with confirmation",
+      "goal": "Get a card for dining + online shopping with fee up to Rs 1,000 and submit a request",
+      "steps": [
+        {"user": "Hi, I spend about 40k a month, mostly on dining and online shopping. I'm okay with an annual fee up to 1000.",
+         "expect": {"intent": "provide_info", "phase": "recommended", "action": "catalog.recommend",
+                    "state": {"monthly_spend": 40000, "fee_tolerance": 1000, "last_recommendation[0]": "KS-DNS"},
+                    "contains": ["Kestrel Dine & Shop", "[KS-DNS-3, KS-DNS-4]", "assumed split"]}},
+        {"user": "apply for the first one",
+         "expect": {"intent": "select_card", "phase": "card_selected", "state": {"selected_card": "KS-DNS", "expected_slot": "monthly_income"},
+                    "contains": ["net monthly income", "[KS-DNS-7]"]}},
+        {"user": "my take home is 55k",
+         "expect": {"phase": "awaiting_confirmation", "action": "issuer.check_eligibility", "no_action": "issuer.submit_application",
+                    "state": {"monthly_income": 55000}, "contains": ["Shall I submit it?", "eligible"]}},
+        {"user": "yes",
+         "expect": {"intent": "affirm", "phase": "completed", "action": "issuer.submit_application",
+                    "contains": ["Your reference is APP-"]}},
+        {"user": "what's the status of my application?",
+         "expect": {"intent": "check_application", "action": "issuer.get_application", "contains": ["status SUBMITTED"]}}
+      ],
+      "success": {"phase": "completed", "application_card": "KS-DNS"}
+    },
+    {
+      "id": "UC2",
+      "title": "Missing details collected turn by turn, context-resolved numbers, invalid value re-asked",
+      "goal": "User starts vague; assistant asks targeted questions until it can recommend, then completes a request",
+      "steps": [
+        {"user": "I need a credit card",
+         "expect": {"contains": ["how much you spend"], "state": {"expected_slot": "monthly_spend"}}},
+        {"user": "around 25k",
+         "expect": {"intent": "provide_info", "state": {"monthly_spend": 25000, "expected_slot": "spend_pattern"},
+                    "contains": ["Where does most of that go?"]}},
+        {"user": "sorry, make it 35k instead",
+         "expect": {"state": {"monthly_spend": 35000}, "contains": ["Rs 25,000 -> Rs 35,000"]}},
+        {"user": "mostly groceries and fuel",
+         "expect": {"state": {"mentioned_categories": ["groceries", "fuel"], "expected_slot": "fee_tolerance"},
+                    "contains": ["How much annual fee"]}},
+        {"user": "fee up to 80000",
+         "expect": {"state": {"fee_tolerance": null}, "contains": ["outside the range"], "no_action": "catalog.recommend"}},
+        {"user": "no fee please",
+         "expect": {"phase": "recommended", "state": {"fee_tolerance": 0, "last_recommendation": ["SF-STR", "KS-ZRO"]},
+                    "contains": ["Lifetime free"]}},
+        {"user": "go with the first one",
+         "expect": {"state": {"selected_card": "SF-STR"}, "contains": ["net monthly income"]}},
+        {"user": "28000",
+         "expect": {"phase": "awaiting_confirmation", "state": {"monthly_income": 28000}, "contains": ["as your monthly income"]}},
+        {"user": "yes please",
+         "expect": {"phase": "completed", "action": "issuer.submit_application", "contains": ["Your reference is APP-"]}}
+      ],
+      "success": {"phase": "completed", "application_card": "SF-STR"}
+    },
+    {
+      "id": "UC3",
+      "title": "User correction after a card is offered: dependent values re-checked",
+      "goal": "User lowers the fee limit while a confirmation is pending; the offered card no longer fits and is withdrawn",
+      "steps": [
+        {"user": "I spend 60k a month: 25k on travel, 10k on dining. Fee up to 3000 is fine, and I want lounge access.",
+         "expect": {"phase": "recommended", "state": {"category_spend": {"travel": 25000, "dining": 10000}, "wants_lounge": true,
+                    "last_recommendation[0]": "OR-VOY"}, "contains": ["Orion Voyager Travel", "[OR-VOY-5]"]}},
+        {"user": "go with the first one",
+         "expect": {"state": {"selected_card": "OR-VOY"}}},
+        {"user": "I earn 1.2 lakh a month",
+         "expect": {"phase": "awaiting_confirmation", "state": {"monthly_income": 120000}}},
+        {"user": "actually make the fee limit 1000",
+         "expect": {"phase": "recommended", "no_action": "issuer.submit_application",
+                    "state": {"fee_tolerance": 1000, "selected_card": null, "last_recommendation[0]": "NB-PLR"},
+                    "contains": ["no longer fits", "nothing was submitted", "top pick changes from Orion Voyager Travel to Nimbus Platinum Rewards"]}},
+        {"user": "apply for the first one",
+         "expect": {"phase": "awaiting_confirmation", "state": {"selected_card": "NB-PLR"}}},
+        {"user": "yes",
+         "expect": {"phase": "completed", "contains": ["Nimbus Platinum Rewards"]}}
+      ],
+      "success": {"phase": "completed", "application_card": "NB-PLR"}
+    },
+    {
+      "id": "UC4",
+      "title": "Questions on card terms answered from the terms document with citations; context carried by 'it'",
+      "goal": "User checks late fee, lounge and waiver of one card, compares it with another, and asks something not in the terms",
+      "steps": [
+        {"user": "what's the late payment fee on the Voyager card?",
+         "expect": {"intent": "ask_term", "action": "terms.search", "contains": ["[OR-VOY-8]", "Rs 750 for Rs 5,001 to Rs 20,000"]}},
+        {"user": "and does it have lounge access?",
+         "expect": {"intent": "ask_term", "contains": ["[OR-VOY-5]", "8 complimentary domestic"]}},
+        {"user": "compare it with Signature Travel",
+         "expect": {"intent": "compare", "contains": ["Orion Voyager Travel", "Saffron Signature Travel", "[SF-SIG-6]"]}},
+        {"user": "does Voyager give free movie tickets?",
+         "expect": {"intent": "ask_term", "contains": ["couldn't find anything", "won't guess"], "not_contains": ["movie ticket"]}},
+        {"user": "is the annual fee waived on it?",
+         "expect": {"intent": "ask_term", "contains": ["[OR-VOY-2]", "Rs 3,00,000"]}}
+      ],
+      "success": {"all_steps": true}
+    },
+    {
+      "id": "UC5",
+      "title": "Ambiguous reference, unavailable card, unknown card and out-of-scope request",
+      "goal": "Assistant clarifies 'platinum', refuses a paused card, reports a card it does not know, and declines unrelated requests",
+      "steps": [
+        {"user": "tell me about the platinum card",
+         "expect": {"contains": ["matches more than one card", "Nimbus Platinum Rewards", "Orion Platinum Fuel"],
+                    "state": {"pending_ambiguity.options": ["NB-PLR", "OR-PFU"]}}},
+        {"user": "the nimbus one",
+         "expect": {"intent": "clarification", "contains": ["Nimbus Platinum Rewards - Nimbus Bank", "[NB-PLR-7]"],
+                    "state": {"pending_ambiguity": null, "focus_card": "NB-PLR"}}},
+        {"user": "I want the Orion Elite Metal",
+         "expect": {"intent": "select_card", "contains": ["paused new applications", "[OR-ELT-9]"], "state": {"selected_card": null}}},
+        {"user": "what about the diamond infinite card?",
+         "expect": {"contains": ["couldn't find a card called \"diamond infinite\""]}},
+        {"user": "can you check my credit score?",
+         "expect": {"intent": "out_of_scope", "contains": ["outside what I can help with"]}}
+      ],
+      "success": {"all_steps": true}
+    },
+    {
+      "id": "UC6",
+      "title": "Mock issuer service failure, honest error, retry, and lookup of a non-existent record",
+      "goal": "Submission fails while the issuer is down; nothing is claimed; retry succeeds once it is back",
+      "steps": [
+        {"user": "I spend 50k a month mostly on travel, fee up to 3000",
+         "expect": {"phase": "recommended", "state": {"last_recommendation[0]": "OR-VOY"}}},
+        {"user": "apply for the first one", "expect": {"state": {"selected_card": "OR-VOY"}}},
+        {"user": "my income is 90k", "expect": {"phase": "awaiting_confirmation"}},
+        {"harness": {"fail_issuers": ["orion"]}},
+        {"user": "yes",
+         "expect": {"phase": "awaiting_confirmation", "contains": ["NOT submitted"], "not_contains": ["Your reference is"],
+                    "state": {"application": null, "pending_failure.action": "submit"}}},
+        {"user": "retry", "expect": {"intent": "retry", "contains": ["NOT submitted"], "state": {"application": null}}},
+        {"harness": {"fail_issuers": []}},
+        {"user": "retry", "expect": {"phase": "completed", "contains": ["Your reference is APP-"]}},
+        {"user": "status of APP-20260101-ZZZZZZ",
+         "expect": {"intent": "check_application", "contains": ["couldn't find any application"]}}
+      ],
+      "success": {"phase": "completed", "application_card": "OR-VOY"}
+    }
+  ],
+  "edge_cases": [
+    {
+      "id": "N1", "title": "Empty and whitespace-only input",
+      "steps": [{"user": "   ", "expect": {"intent": "empty", "contains": ["didn't get any text"], "state": {"monthly_spend": null}}}]
+    },
+    {
+      "id": "N2", "title": "Gibberish input",
+      "steps": [{"user": "asdfgh qwerty zxcv", "expect": {"intent": "unknown", "contains": ["didn't quite get that"]}}]
+    },
+    {
+      "id": "N3", "title": "Out-of-range values rejected and re-asked",
+      "steps": [
+        {"user": "I spend 30k a month on groceries and my income is 2000",
+         "expect": {"state": {"monthly_income": null, "category_spend": {"groceries": 30000}}, "contains": ["outside the income range"]}},
+        {"user": "fee up to 75000", "expect": {"state": {"fee_tolerance": null}, "contains": ["outside the range"]}}
+      ]
+    },
+    {
+      "id": "N4", "title": "Income below the selected card's minimum: request blocked, eligible cards offered",
+      "steps": [
+        {"user": "I spend 70k a month, 30k on travel, fee doesn't matter",
+         "expect": {"state": {"last_recommendation[0]": "SF-SIG"}}},
+        {"user": "apply for the first one", "expect": {"state": {"selected_card": "SF-SIG"}}},
+        {"user": "I earn 45k",
+         "expect": {"phase": "recommended", "no_action": "issuer.submit_application",
+                    "state": {"selected_card": null, "last_recommendation[0]": "NB-PLR"}, "contains": ["no longer fits", "[SF-SIG-7]"]}}
+      ]
+    },
+    {
+      "id": "N5", "title": "User says no at the confirmation step",
+      "steps": [
+        {"user": "I spend 20k a month mostly online, no annual fee", "expect": {"phase": "recommended"}},
+        {"user": "the first one", "expect": {"state": {"selected_card": "KS-ZRO"}}},
+        {"user": "30k", "expect": {"phase": "awaiting_confirmation"}},
+        {"user": "no, don't submit", "expect": {"intent": "deny", "phase": "recommended", "no_action": "issuer.submit_application",
+                                               "state": {"selected_card": null, "application": null}, "contains": ["have not submitted"]}}
+      ]
+    },
+    {
+      "id": "N6", "title": "Over-long input",
+      "steps": [{"user": "@@LONG@@", "expect": {"intent": "too_long", "contains": ["quite long"]}}]
+    },
+    {
+      "id": "N7", "title": "Confirmation and ordinal with nothing pending",
+      "steps": [
+        {"user": "yes", "expect": {"intent": "affirm", "no_action": "issuer.submit_application", "state": {"application": null}}},
+        {"user": "apply for the second one", "expect": {"intent": "select_card", "contains": ["haven't shown you a list"], "state": {"selected_card": null}}}
+      ]
+    },
+    {
+      "id": "N8", "title": "No card satisfies the constraints",
+      "steps": [
+        {"user": "I spend 30k a month on travel, I want lounge access and no annual fee",
+         "expect": {"state": {"last_recommendation": []}, "contains": ["None of the open cards fit", "Closest options"]}},
+        {"user": "ok, up to 1000 then",
+         "expect": {"phase": "recommended", "state": {"fee_tolerance": 1000, "last_recommendation[0]": "NB-PLR"}}}
+      ]
+    }
+  ]
+}
